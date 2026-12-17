@@ -116,6 +116,10 @@ Can be extended to AI oracles for real-time market data.
 
 Inspired by AI-enhanced commerce and eBay-like decentralized auctions.
 
+
+<img width="1536" height="865" alt="image" src="https://github.com/user-attachments/assets/9cdedab5-f6f5-4928-b7ea-332315ec908c" />
+
+
 # RESULT:
 
-
+Thus AI-Powered smart contract for decentralized negotiation is executed successfully.
